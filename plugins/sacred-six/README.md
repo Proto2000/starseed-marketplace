@@ -8,13 +8,16 @@ fingertips while every word your AI writes stays in **your** voice, drawn from
 
 ## What's in this plugin
 
-- **The connector** — a remote MCP server (`sacred-six`) that gives Claude your
-  blueprint (`six_overview`, `six_check_pillar`, `six_pillar_guide`,
-  `six_launch_guide`) and Vanessa's knowledge base (`kb_search`, and more),
-  scoped to your membership. You sign in once with your Starseed account.
+- **The connector** — a remote MCP server (`sacred-six`) that gives Claude
+  Vanessa's guided blueprint and launch work, her knowledge base (`kb_search`,
+  and more), and the setup for your business folder, scoped to your
+  membership. You sign in once with your Starseed account. Your own blueprint,
+  clients and drafts are never stored on it: they stay in files on your
+  computer.
 - **The skill** — teaches Claude to ground your business work (launch emails,
   offers, pricing, messaging) in your own blueprint and Vanessa's teaching
-  before answering, and to turn a completed blueprint into durable local skills.
+  before answering, and to keep that work in your business folder: a plain
+  folder with your blueprint, your clients, your launches and your notes.
 
 ## Install
 
