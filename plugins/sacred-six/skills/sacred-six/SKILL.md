@@ -60,7 +60,11 @@ take" and *this member's* next right move.
 **Vanessa's knowledge base:**
 - `kb_search` — search Vanessa's teaching for the frameworks behind the work.
 - `kb_fetch_chunk` — pull a full passage when a snippet isn't enough.
-- `kb_list_courses`, `kb_related_unowned` — what's available, and what's nearby.
+- `kb_list_courses` — which of Vanessa's courses the member can draw on.
+
+These eight are the whole set. Your app may show each name with a prefix in
+front of it; the last part of the name is what matters. If a tool named here
+is not available, say so plainly rather than improvising its job.
 
 ## 1. Everyday mode — ground the work first
 
@@ -81,11 +85,15 @@ not answer from general marketing knowledge.** First:
    member's own words carry it.
 
 If the member wants to **build or work through their blueprint itself** — start
-it, work a pillar, build a launch plan — don't interview them here. The
-connector has guided experiences for exactly that (`six_start_blueprint`,
-`six_work_pillar`, `six_build_launch_plan`); hand off to those and let Vanessa's
-guided flow run. This skill supports the work around the blueprint; it never
-re-runs the interview.
+it, work a pillar, build a launch plan — don't make up an interview here. Let
+Vanessa's guided flow run, using the tools above:
+
+- To start or resume the blueprint: call `six_overview` and follow it.
+- To work one pillar: call `six_pillar_guide` for that pillar and follow it.
+- To build a launch plan: call `six_launch_guide` and follow it.
+
+This skill supports the work around the blueprint; it never replaces the
+guided conversation.
 
 Never write anything for the member in Vanessa's voice-as-Vanessa. The teaching
 informs the work; the words stay theirs.
