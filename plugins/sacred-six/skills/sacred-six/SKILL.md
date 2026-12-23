@@ -5,12 +5,13 @@ description: >-
   launch email or sales page, planning or pricing an offer, shaping their
   messaging or positioning, deciding what to say to their audience, keeping
   track of clients and follow-ups, setting up or checking their business
-  folder, or asking "what would Vanessa say about this?" / "how would Vanessa
-  approach this?". Grounds the answer in the member's own Sacred Six blueprint
-  and Vanessa's teaching before responding, and keeps their work in their
-  business folder. Triggers on launches, emails, offers, pricing, messaging,
-  positioning, content, clients, follow-ups, "my business folder", and any
-  moment the member wants Vanessa's frame instead of generic advice.
+  folder, "organize my business files", or asking "what would Vanessa say about
+  this?" / "how would Vanessa approach this?". Grounds the answer in the
+  member's own Sacred Six blueprint and Vanessa's teaching before responding,
+  and keeps their work in their business folder. Triggers on launches, emails,
+  offers, pricing, messaging, positioning, content, clients, follow-ups, "my
+  business folder", and any moment the member wants Vanessa's frame instead of
+  generic advice.
 ---
 
 # Sacred Six
@@ -106,14 +107,17 @@ live, in plain files with plain names they can open and read.
 - **If this folder is already a business folder,** its `AGENTS.md` is in charge.
   Follow it for where things go, how clients are logged, what may be sent, and
   how each reply ends when something was drafted or sent.
-- **If it is not, and the member is doing real work here,** offer once, warmly
-  and briefly, to set one up. If they say yes, call `six_workspace` and follow
-  what it returns. If this looks like their home, Desktop, Documents or
-  Downloads folder, or a folder for something else (a website, a code project),
-  suggest a new folder for their business and wait until they open a session
-  there.
+- **If it is not, the member is doing real work here, and she has no blueprint
+  yet,** offer once, warmly and briefly, to set one up. If they say yes, call
+  `six_workspace` and follow what it returns. If this looks like their home,
+  Desktop, Documents or Downloads folder, or a folder for something else (a
+  website, a code project), suggest a new folder for their business and wait
+  until they open a session there.
 - **"Set up", "check" or "update my business folder"** always goes to
   `six_workspace`.
+- **Never design a business-folder layout yourself.** `six_workspace` is the
+  only setup, and it fits around any folders she already has. Call it and
+  follow what it returns.
 - **Older folders named `sacred-six-<pillar>`** came from an earlier version of
   this skill. Leave them where they are. Do not create new ones. If the member
   has those and no blueprint file, offer to bring their words into their
