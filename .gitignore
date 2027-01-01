@@ -4,7 +4,7 @@
 node_modules/
 # macOS junk
 .DS_Store
-# INTERNAL operator tool — hand-delivered, must NOT be published to this PUBLIC repo
-desktop-extension/starbase/
-# INTERNAL tenant operator tool (azul) — hand-delivered, must NOT be published to this PUBLIC repo
-desktop-extension/azul/
+# Only the public Sacred Six extension belongs in this folder. Anything else placed here is ignored;
+# private extensions live in their own private repo.
+desktop-extension/*
+!desktop-extension/sacred-six/
